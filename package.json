@@ -1,0 +1,19 @@
+{
+  "name": "webgl-maze-engine",
+  "version": "1.0.0",
+  "description": "Real-time procedural maze generation and navigation using WebGL 2.0 with DFS backtracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx --yes serve . -p 3000",
+    "preview": "npx --yes serve . -p 3000"
+  },
+  "keywords": [
+    "webgl",
+    "maze",
+    "computer-graphics",
+    "procedural-generation",
+    "depth-first-search"
+  ],
+  "author": "",
+  "license": "MIT"
+}
